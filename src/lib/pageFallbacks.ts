@@ -183,6 +183,10 @@ export function withRequiredFooterLinks<T extends { label: string; href: string 
       nextLinks.push({ label: 'Privacy Policy', href: '/privacy' } as T)
     }
 
+    if (!nextLinks.some((link) => link.href === '/terms#cookies')) {
+      nextLinks.push({ label: 'Website Terms & Cookies', href: '/terms#cookies' } as T)
+    }
+
     return {
       ...column,
       links: nextLinks,
