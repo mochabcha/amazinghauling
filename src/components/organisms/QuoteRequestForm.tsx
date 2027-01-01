@@ -74,6 +74,9 @@ export const QuoteRequestForm: React.FC<QuoteRequestFormProps> = ({
         return
       }
 
+      if (result.ok === true && window.location.pathname === '/contact') {
+        window.dispatchEvent(new Event('amazing-quote-success'))
+      }
       form.reset()
       setStartedAt(Date.now())
       setStatus({

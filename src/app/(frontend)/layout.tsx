@@ -66,6 +66,11 @@ export default async function FrontendLayout({ children }: { children: React.Rea
 
   return (
     <div className="template">
+      <script
+        defer
+        src="https://analytics.embetter.us/ux.js"
+        data-website-id="662c1dc1-0412-4d88-8d1d-1382ed836246"
+      />
       <Header
         logoSrc={resolveMediaUrl(header?.logo) || '/brand/amazing-hauling-logo.png'}
         companyName={header?.companyName || 'Amazing Hauling'}
